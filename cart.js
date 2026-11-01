@@ -1,6 +1,6 @@
 (function(){
   const CART_KEY = 'etounsia_cart';
-  const WHATSAPP_PHONE = '21622155054';
+  const WHATSAPP_PHONE = '216203827778';
   const EMAILJS_PUBLIC_KEY = 'NAJ4Veir8G-lfdliB';
   const EMAILJS_SERVICE_IDS = ['service_tcnc70p'];
   const EMAILJS_TEMPLATE_ID = 'template_4w7t2b6';
